@@ -6,3 +6,7 @@ SELECT categoria, count(*) as total_produtos
 FROM produtos
 GROUP by categoria;
 
+SELECT nome,
+	preco_lista_centavos / 100.0 AS preco_reais
+FROM produtos
+GROUP BY nome;
