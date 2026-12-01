@@ -10,3 +10,10 @@ SELECT nome,
 	preco_lista_centavos / 100.0 AS preco_reais
 FROM produtos
 GROUP BY nome;
+
+/*
+-- Utilização do JOIN
+SELECT
+FROM
+WHERE
+*/
