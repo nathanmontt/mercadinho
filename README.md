@@ -39,8 +39,8 @@ Resolver perguntas de análise de dados com SQL, fundamentando as decisões e ap
 
 ## Perguntas a serem feitas
 
-[ ] Quantas vendas existem, por status?
-[ ] Quantos produtos existem em cada categoria?
+[x] Quantas vendas existem, por status?
+[x] Quantos produtos existem em cada categoria?
 [ ] Calcule o valor de cada item usando centavos e quantidade.
 [ ] Qual o faturamento de vendas concluídas?
 [ ] Qual a quantidade de itens vendidos por categoria?

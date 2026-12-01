@@ -1,7 +1,8 @@
-SELECT *
+SELECT status, count(*) as total_status
 FROM vendas
-WHERE status = 'concluida';
+GROUP BY status;
 
-SELECT categoria, count(*)
+SELECT categoria, count(*) as total_produtos
 FROM produtos
-ORDER by categoria;
+GROUP by categoria;
+
