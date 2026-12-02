@@ -43,7 +43,7 @@ Resolver perguntas de análise de dados com SQL, fundamentando as decisões e ap
 [x] Quantos produtos existem em cada categoria?
 [x] Calcule o valor de cada item usando centavos e quantidade.
 [ ] Qual o faturamento de vendas concluídas? (utilização do JOIN)
-[ ] Qual a quantidade de itens vendidos por categoria?
+[x] Qual a quantidade de itens vendidos por categoria?
 [ ] Quais foram as dez maiores vendas por valor?
 [ ] Qual foi o ticket médio por venda concluída?
 [ ] Quantas vendas sem cliente cadastrado existem (cliente_id NULL)?
