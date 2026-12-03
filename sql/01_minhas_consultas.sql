@@ -20,7 +20,5 @@ WHERE
 
 SELECT nome, categoria, count(nome) as produtos_total
 FROM produtos
-GROUP BY categoria;
-
-SELECT cliente_id, status
-FROM vendas
+GROUP BY categoria
+limit max(10);
