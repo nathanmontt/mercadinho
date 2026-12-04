@@ -18,7 +18,7 @@ FROM
 WHERE
 */
 
-SELECT nome, categoria, count(nome) as produtos_total
-FROM produtos
+SELECT nome, max(preco_unit_centavos) as produtos_total
+FROM itens_venda
 GROUP BY categoria
 limit max(10);
