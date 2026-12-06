@@ -18,7 +18,6 @@ Resolver perguntas de análise de dados com SQL, fundamentando as decisões e ap
 - `GROUP BY`
 - `JOIN`
 - `CASE`
-- `centavos`
 
 ## Como começar
 
