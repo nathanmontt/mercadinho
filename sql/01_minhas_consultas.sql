@@ -18,7 +18,13 @@ FROM
 WHERE
 */
 
+/*
 SELECT nome, max(preco_unit_centavos) as produtos_total
 FROM itens_venda
 GROUP BY categoria
 limit max(10);
+*/
+
+SELECT cliente_id
+FROM vendas
+WHERE cliente_id ISNULL;
