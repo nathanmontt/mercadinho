@@ -1,6 +1,6 @@
 # Projeto 02 — Vendas de mercadinho
 
-**Nível:** Básico / intermediário | **Dados:** 100% fictícios | **Tecnologia:** SQLite 
+**Nível:** Básico / intermediário (uso de JOIN) | **Dados:** 100% fictícios | **Tecnologia:** SQLite 
 
 ## Situação
 
