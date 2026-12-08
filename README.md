@@ -45,7 +45,7 @@ Resolver perguntas de análise de dados com SQL, fundamentando as decisões e ap
 [x] Qual a quantidade de itens vendidos por categoria?
 [ ] Quais foram as dez maiores vendas por valor?
 [ ] Qual foi o ticket médio por venda concluída?
-[ ] Quantas vendas sem cliente cadastrado existem (cliente_id NULL)?
+[x] Quantas vendas sem cliente cadastrado existem (cliente_id NULL)?
 
 **EXTRA**
 [ ] Explique como você impediu que um JOIN multiplicasse o número de vendas?
