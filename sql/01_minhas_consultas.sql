@@ -25,6 +25,7 @@ GROUP BY categoria
 limit max(10);
 */
 
-SELECT cliente_id
+SELECT count(cliente_id) as teste
 FROM vendas
-WHERE cliente_id ISNULL;
+WHERE cliente_id ISNULL
+GROUP by cliente_id;
